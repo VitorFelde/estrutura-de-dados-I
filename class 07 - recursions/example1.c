@@ -17,7 +17,5 @@ int main (){
 	printf ("Entre com o valor de n: ");
 	scanf ("%d", &numero);
 	termo=fib(numero);
-	printf ("\n\n%d", termo);
-	
-	
+	printf ("\n\n%d", termo);	
 }
